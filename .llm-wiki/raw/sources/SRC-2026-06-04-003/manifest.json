@@ -1,0 +1,11 @@
+{
+  "id": "SRC-2026-06-04-003",
+  "captured": "2026-06-04",
+  "packet_version": "1.0",
+  "title": "sections_all.txt",
+  "file_path": "/tmp/sections_all.txt",
+  "format": "text",
+  "extractor": "passthrough",
+  "extraction_status": "success",
+  "content_type": "text/plain"
+}

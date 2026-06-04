@@ -1,0 +1,204 @@
+{
+  "main": {
+    "id": "f5035c5ca6d1c0dd",
+    "type": "split",
+    "children": [
+      {
+        "id": "4b298931685dfd52",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ae4237bc0193455f",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d32209e596fa833f",
+    "type": "split",
+    "children": [
+      {
+        "id": "7943a53cab9f0c02",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "de573b5534d712a0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "50f5f133ff7e5d3a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "4f9aa4ced05ba4dd",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9d318b4324161d87",
+    "type": "split",
+    "children": [
+      {
+        "id": "542e61a17c2f52a4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4728f6533c7108ea",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "wiki/sections/sheet-1---fundamentals-of-space-robotics---detailed-explanation.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for sheet-1---fundamentals-of-space-robotics---detailed-explanation"
+            }
+          },
+          {
+            "id": "e624c0ca1e57f8e0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "wiki/sections/sheet-1---fundamentals-of-space-robotics---detailed-explanation.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from sheet-1---fundamentals-of-space-robotics---detailed-explanation"
+            }
+          },
+          {
+            "id": "0cb50079031acb1c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c7d022104d701b42",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b1470a5af84bb34f",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "wiki/sections/sheet-1---fundamentals-of-space-robotics---detailed-explanation.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of sheet-1---fundamentals-of-space-robotics---detailed-explanation"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "ae4237bc0193455f",
+  "lastOpenFiles": [
+    "wiki/lectures/robotics3.md",
+    "wiki/lectures/space-robotics8.md",
+    "wiki/lectures/space-robotics7.md",
+    "wiki/lectures/space-robotics6.md",
+    "wiki/lectures/space-robotics5.md",
+    "wiki/lectures/space-robotics4.md",
+    "wiki/lectures/space-robotics2.md",
+    "wiki/lectures/space-robotics1.md",
+    "wiki/lectures/01-space-robotics1-ch1-foundations.md",
+    "wiki/concepts/ros-vs-flight-software-frameworks.md",
+    "wiki/concepts/a-path-planning-algorithm.md",
+    "wiki/concepts/bldc-motors-for-space-applications.md",
+    "wiki/concepts/lidar-and-stereo-vision.md",
+    "wiki/concepts/lagrangian-dynamics.md",
+    "wiki/concepts/kinematics-dh-convention.md",
+    "wiki/sections/sheet-1---fundamentals-of-space-robotics---detailed-explanation.md",
+    "wiki/entities/sns-541-robotics-sheets.md",
+    "wiki/concepts/Outgassing.md",
+    "wiki/concepts/Kalman Filter.md"
+  ]
+}

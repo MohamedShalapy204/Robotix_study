@@ -1,0 +1,464 @@
+{
+  "gaps": [
+    {
+      "topic": "concepts/probability-and-statistics",
+      "mentionedBy": [
+        "concepts/bayesian-inference"
+      ]
+    },
+    {
+      "topic": "concepts/actuators",
+      "mentionedBy": [
+        "concepts/dc-motors"
+      ]
+    },
+    {
+      "topic": "concepts/calculus",
+      "mentionedBy": [
+        "concepts/trajectory-generation"
+      ]
+    },
+    {
+      "topic": "Outgassing",
+      "mentionedBy": [
+        "entities/sns-541-robotics-sheets",
+        "entities/space-robotics",
+        "lectures/01-space-robotics1-ch1-foundations",
+        "sections/chapter1-foundations-sheets",
+        "sections/chapter3-physics-mechanics",
+        "sources/SRC-2026-06-04-004",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "Cold Welding",
+      "mentionedBy": [
+        "entities/sns-541-robotics-sheets",
+        "entities/space-robotics",
+        "lectures/01-space-robotics1-ch1-foundations",
+        "sections/chapter1-foundations-sheets",
+        "sections/chapter3-physics-mechanics",
+        "sources/SRC-2026-06-04-004",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "DC Motors",
+      "mentionedBy": [
+        "entities/sns-541-robotics-sheets",
+        "entities/space-robotics",
+        "lectures/01-space-robotics1-ch1-foundations",
+        "lectures/05-space-robotics5-ch4-fundamentals",
+        "sections/chapter1-foundations-sheets",
+        "sections/chapter4-robotics-fundamentals",
+        "sources/SRC-2026-06-04-004",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "LiDAR",
+      "mentionedBy": [
+        "entities/sns-541-robotics-sheets",
+        "entities/space-robotics",
+        "lectures/01-space-robotics1-ch1-foundations",
+        "sections/chapter1-foundations-sheets",
+        "sources/SRC-2026-06-04-004",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "Linear Algebra",
+      "mentionedBy": [
+        "entities/sns-541-robotics-sheets",
+        "entities/space-robotics",
+        "lectures/01-space-robotics1-ch1-foundations",
+        "lectures/03-space-robotics2-ch2-math-foundations",
+        "lectures/06-space-robotics6-ch5-kinematics",
+        "sections/chapter2-mathematical-foundations",
+        "sections/chapter5-kinematics-dynamics",
+        "sources/SRC-2026-06-04-004",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "Trajectory Generation",
+      "mentionedBy": [
+        "entities/sns-541-robotics-sheets",
+        "lectures/04-space-robotics4-ch3-physics",
+        "lectures/06-space-robotics6-ch5-kinematics",
+        "sections/chapter1-foundations-sheets",
+        "sections/chapter2-mathematical-foundations",
+        "sections/chapter5-kinematics-dynamics",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "Bayesian Inference",
+      "mentionedBy": [
+        "entities/sns-541-robotics-sheets",
+        "lectures/02-robotics3-ch2-probability",
+        "lectures/08-space-robotics8-ch2-probability",
+        "sections/chapter1-foundations-sheets",
+        "sections/chapter2-mathematical-foundations",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "Kalman Filter",
+      "mentionedBy": [
+        "entities/sns-541-robotics-sheets",
+        "entities/space-robotics",
+        "lectures/02-robotics3-ch2-probability",
+        "lectures/03-space-robotics2-ch2-math-foundations",
+        "lectures/08-space-robotics8-ch2-probability",
+        "sections/chapter1-foundations-sheets",
+        "sections/chapter2-mathematical-foundations",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "Thermal Management",
+      "mentionedBy": [
+        "entities/sns-541-robotics-sheets",
+        "entities/space-robotics",
+        "lectures/01-space-robotics1-ch1-foundations",
+        "lectures/03-space-robotics2-ch2-math-foundations",
+        "sections/chapter2-mathematical-foundations",
+        "sections/chapter3-physics-mechanics",
+        "sources/SRC-2026-06-04-004",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "Space Robotics",
+      "mentionedBy": [
+        "entities/sns-541-robotics-sheets",
+        "lectures/01-space-robotics1-ch1-foundations",
+        "lectures/02-robotics3-ch2-probability",
+        "lectures/03-space-robotics2-ch2-math-foundations",
+        "lectures/04-space-robotics4-ch3-physics",
+        "lectures/05-space-robotics5-ch4-fundamentals",
+        "lectures/08-space-robotics8-ch2-probability",
+        "sections/chapter1-foundations-sheets",
+        "sections/chapter3-physics-mechanics",
+        "sections/chapter4-robotics-fundamentals",
+        "sections/chapter7-robotic-software",
+        "sources/SRC-2026-06-04-004",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "Calculus",
+      "mentionedBy": [
+        "entities/space-robotics",
+        "lectures/03-space-robotics2-ch2-math-foundations",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "Probability and Statistics",
+      "mentionedBy": [
+        "entities/space-robotics",
+        "lectures/03-space-robotics2-ch2-math-foundations",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "Radiation Hardening",
+      "mentionedBy": [
+        "entities/space-robotics",
+        "lectures/01-space-robotics1-ch1-foundations",
+        "lectures/03-space-robotics2-ch2-math-foundations",
+        "sections/chapter2-mathematical-foundations",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "Stereo Vision",
+      "mentionedBy": [
+        "entities/space-robotics",
+        "lectures/01-space-robotics1-ch1-foundations",
+        "sections/chapter1-foundations-sheets",
+        "sources/SRC-2026-06-04-004",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "SRC-2026-06-04-004",
+      "mentionedBy": [
+        "lectures/01-space-robotics1-ch1-foundations"
+      ]
+    },
+    {
+      "topic": "DH Convention",
+      "mentionedBy": [
+        "lectures/01-space-robotics1-ch1-foundations",
+        "lectures/04-space-robotics4-ch3-physics",
+        "lectures/05-space-robotics5-ch4-fundamentals",
+        "lectures/06-space-robotics6-ch5-kinematics",
+        "sections/chapter4-robotics-fundamentals",
+        "sections/chapter5-kinematics-dynamics",
+        "sources/SRC-2026-06-04-004",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "Navigation",
+      "mentionedBy": [
+        "lectures/01-space-robotics1-ch1-foundations",
+        "lectures/07-space-robotics7-ch6-navigation",
+        "sections/chapter6-navigation-autonomy",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "A* Path Planning",
+      "mentionedBy": [
+        "lectures/01-space-robotics1-ch1-foundations",
+        "lectures/07-space-robotics7-ch6-navigation",
+        "sections/chapter1-foundations-sheets",
+        "sections/chapter6-navigation-autonomy",
+        "sources/SRC-2026-06-04-004",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "Computer Vision",
+      "mentionedBy": [
+        "lectures/01-space-robotics1-ch1-foundations",
+        "lectures/07-space-robotics7-ch6-navigation",
+        "sections/chapter6-navigation-autonomy",
+        "sources/SRC-2026-06-04-004",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "ROS and Flight Software",
+      "mentionedBy": [
+        "lectures/01-space-robotics1-ch1-foundations",
+        "sections/chapter7-robotic-software",
+        "sources/SRC-2026-06-04-004",
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "Robotics Study Index",
+      "mentionedBy": [
+        "lectures/01-space-robotics1-ch1-foundations",
+        "sections/chapter1-foundations-sheets",
+        "sections/chapter2-mathematical-foundations",
+        "sections/chapter3-physics-mechanics",
+        "sections/chapter4-robotics-fundamentals",
+        "sections/chapter5-kinematics-dynamics",
+        "sections/chapter6-navigation-autonomy",
+        "sections/chapter7-robotic-software"
+      ]
+    },
+    {
+      "topic": "SRC-2026-06-04-007",
+      "mentionedBy": [
+        "lectures/02-robotics3-ch2-probability"
+      ]
+    },
+    {
+      "topic": "SRC-2026-06-04-008",
+      "mentionedBy": [
+        "lectures/03-space-robotics2-ch2-math-foundations"
+      ]
+    },
+    {
+      "topic": "SRC-2026-06-04-009",
+      "mentionedBy": [
+        "lectures/04-space-robotics4-ch3-physics"
+      ]
+    },
+    {
+      "topic": "SRC-2026-06-04-010",
+      "mentionedBy": [
+        "lectures/05-space-robotics5-ch4-fundamentals"
+      ]
+    },
+    {
+      "topic": "SRC-2026-06-04-011",
+      "mentionedBy": [
+        "lectures/06-space-robotics6-ch5-kinematics"
+      ]
+    },
+    {
+      "topic": "SRC-2026-06-04-012",
+      "mentionedBy": [
+        "lectures/07-space-robotics7-ch6-navigation"
+      ]
+    },
+    {
+      "topic": "SRC-2026-06-04-013",
+      "mentionedBy": [
+        "lectures/08-space-robotics8-ch2-probability"
+      ]
+    },
+    {
+      "topic": "SRC-2026-06-04-015",
+      "mentionedBy": [
+        "sections/chapter1-foundations-sheets"
+      ]
+    },
+    {
+      "topic": "01-space-robotics1-ch1-foundations",
+      "mentionedBy": [
+        "sections/chapter1-foundations-sheets"
+      ]
+    },
+    {
+      "topic": "SRC-2026-06-04-003",
+      "mentionedBy": [
+        "sections/chapter2-mathematical-foundations",
+        "sections/chapter3-physics-mechanics",
+        "sections/chapter4-robotics-fundamentals",
+        "sections/chapter5-kinematics-dynamics",
+        "sections/chapter6-navigation-autonomy",
+        "sections/chapter7-robotic-software"
+      ]
+    },
+    {
+      "topic": "entity-name",
+      "mentionedBy": [
+        "sources/SRC-2026-06-04-001",
+        "sources/SRC-2026-06-04-002",
+        "sources/SRC-2026-06-04-003",
+        "sources/SRC-2026-06-04-005",
+        "sources/SRC-2026-06-04-006",
+        "sources/SRC-2026-06-04-007",
+        "sources/SRC-2026-06-04-008",
+        "sources/SRC-2026-06-04-009",
+        "sources/SRC-2026-06-04-010",
+        "sources/SRC-2026-06-04-011",
+        "sources/SRC-2026-06-04-012",
+        "sources/SRC-2026-06-04-013",
+        "sources/SRC-2026-06-04-014",
+        "sources/SRC-2026-06-04-015"
+      ]
+    },
+    {
+      "topic": "concept-name",
+      "mentionedBy": [
+        "sources/SRC-2026-06-04-001",
+        "sources/SRC-2026-06-04-002",
+        "sources/SRC-2026-06-04-003",
+        "sources/SRC-2026-06-04-005",
+        "sources/SRC-2026-06-04-006",
+        "sources/SRC-2026-06-04-007",
+        "sources/SRC-2026-06-04-008",
+        "sources/SRC-2026-06-04-009",
+        "sources/SRC-2026-06-04-010",
+        "sources/SRC-2026-06-04-011",
+        "sources/SRC-2026-06-04-012",
+        "sources/SRC-2026-06-04-013",
+        "sources/SRC-2026-06-04-014",
+        "sources/SRC-2026-06-04-015"
+      ]
+    },
+    {
+      "topic": "Space Environment",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "SNS 541 Robotics Sheets",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "01-space-robotics1-ch1-foundations\\",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "02-robotics3-ch2-probability\\",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "03-space-robotics2-ch2-math-foundations\\",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "04-space-robotics4-ch3-physics\\",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "05-space-robotics5-ch4-fundamentals\\",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "06-space-robotics6-ch5-kinematics\\",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "07-space-robotics7-ch6-navigation\\",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "08-space-robotics8-ch2-probability\\",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "chapter1-foundations-sheets\\",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "chapter2-mathematical-foundations\\",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "chapter3-physics-mechanics\\",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "chapter4-robotics-fundamentals\\",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "chapter5-kinematics-dynamics\\",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "chapter6-navigation-autonomy\\",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    },
+    {
+      "topic": "chapter7-robotic-software\\",
+      "mentionedBy": [
+        "syntheses/robotics-study-index"
+      ]
+    }
+  ],
+  "generated": "2026-06-04T19:46:36.848Z"
+}

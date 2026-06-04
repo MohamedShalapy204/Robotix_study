@@ -1,0 +1,696 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-06-04T21:14:05.780Z",
+  "pages": {
+    "concepts/A* Path Planning": {
+      "type": "concept",
+      "title": "A* Path Planning",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/Bayesian Inference": {
+      "type": "concept",
+      "title": "Bayesian Inference",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/Calculus": {
+      "type": "concept",
+      "title": "Calculus",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/Cold Welding": {
+      "type": "concept",
+      "title": "Cold Welding",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/Computer Vision": {
+      "type": "concept",
+      "title": "Computer Vision",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/DC Motors": {
+      "type": "concept",
+      "title": "DC Motors",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/DH Convention": {
+      "type": "concept",
+      "title": "DH Convention",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/Kalman Filter": {
+      "type": "concept",
+      "title": "Kalman Filter",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/LiDAR": {
+      "type": "concept",
+      "title": "LiDAR",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/Linear Algebra": {
+      "type": "concept",
+      "title": "Linear Algebra",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/Navigation": {
+      "type": "concept",
+      "title": "Navigation",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/Outgassing": {
+      "type": "concept",
+      "title": "Outgassing",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/Probability and Statistics": {
+      "type": "concept",
+      "title": "Probability and Statistics",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/ROS and Flight Software": {
+      "type": "concept",
+      "title": "ROS and Flight Software",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/Radiation Hardening": {
+      "type": "concept",
+      "title": "Radiation Hardening",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/Robotics Study Index": {
+      "type": "concept",
+      "title": "Robotics Study Index",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/SRC-2026-06-04-003": {
+      "type": "concept",
+      "title": "SRC-2026-06-04-003",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/Space Robotics": {
+      "type": "concept",
+      "title": "Space Robotics",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/Stereo Vision": {
+      "type": "concept",
+      "title": "Stereo Vision",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/Thermal Management": {
+      "type": "concept",
+      "title": "Thermal Management",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/Trajectory Generation": {
+      "type": "concept",
+      "title": "Trajectory Generation",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/a-path-planning-algorithm": {
+      "type": "page",
+      "title": "a-path-planning-algorithm",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/a-path-planning": {
+      "type": "page",
+      "title": "a-path-planning",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/bayesian-inference": {
+      "type": "page",
+      "title": "bayesian-inference",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/bldc-motors-for-space-applications": {
+      "type": "page",
+      "title": "bldc-motors-for-space-applications",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/computer-vision": {
+      "type": "page",
+      "title": "computer-vision",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/concept-name": {
+      "type": "concept",
+      "title": "concept-name",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/dc-motors": {
+      "type": "page",
+      "title": "dc-motors",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/dh-convention": {
+      "type": "page",
+      "title": "dh-convention",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/entity-name": {
+      "type": "concept",
+      "title": "entity-name",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/kalman-filter": {
+      "type": "page",
+      "title": "kalman-filter",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/kinematics-dh-convention": {
+      "type": "page",
+      "title": "kinematics-dh-convention",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/lagrangian-dynamics": {
+      "type": "page",
+      "title": "lagrangian-dynamics",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/lidar-and-stereo-vision": {
+      "type": "page",
+      "title": "lidar-and-stereo-vision",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/lidar": {
+      "type": "page",
+      "title": "lidar",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/linear-algebra": {
+      "type": "page",
+      "title": "linear-algebra",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/navigation": {
+      "type": "page",
+      "title": "navigation",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/outgassing": {
+      "type": "page",
+      "title": "outgassing",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/radiation-hardening": {
+      "type": "page",
+      "title": "radiation-hardening",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/ros-and-flight-software": {
+      "type": "page",
+      "title": "ros-and-flight-software",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/ros-vs-flight-software-frameworks": {
+      "type": "page",
+      "title": "ros-vs-flight-software-frameworks",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/sensors": {
+      "type": "concept",
+      "title": "sensors",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/space-environment": {
+      "type": "concept",
+      "title": "space-environment",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "sources": [],
+      "status": "stub"
+    },
+    "concepts/stereo-vision": {
+      "type": "page",
+      "title": "stereo-vision",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/thermal-management": {
+      "type": "page",
+      "title": "thermal-management",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "concepts/trajectory-generation": {
+      "type": "page",
+      "title": "trajectory-generation",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "entities/sns-541-robotics-sheets": {
+      "type": "page",
+      "title": "sns-541-robotics-sheets",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "entities/space-robotics": {
+      "type": "page",
+      "title": "space-robotics",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "lectures/robotics3": {
+      "type": "page",
+      "title": "robotics3",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "lectures/space-robotics1": {
+      "type": "page",
+      "title": "space-robotics1",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "lectures/space-robotics2": {
+      "type": "page",
+      "title": "space-robotics2",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "lectures/space-robotics4": {
+      "type": "page",
+      "title": "space-robotics4",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "lectures/space-robotics5": {
+      "type": "page",
+      "title": "space-robotics5",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "lectures/space-robotics6": {
+      "type": "page",
+      "title": "space-robotics6",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "lectures/space-robotics7": {
+      "type": "page",
+      "title": "space-robotics7",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "lectures/space-robotics8": {
+      "type": "page",
+      "title": "space-robotics8",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "sections/chapter1-foundations-sheets": {
+      "type": "page",
+      "title": "chapter1-foundations-sheets",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "sections/chapter2-mathematical-foundations": {
+      "type": "page",
+      "title": "chapter2-mathematical-foundations",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "sections/chapter3-physics-mechanics": {
+      "type": "page",
+      "title": "chapter3-physics-mechanics",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "sections/chapter4-robotics-fundamentals": {
+      "type": "page",
+      "title": "chapter4-robotics-fundamentals",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "sections/chapter5-kinematics-dynamics": {
+      "type": "page",
+      "title": "chapter5-kinematics-dynamics",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "sections/chapter6-navigation-autonomy": {
+      "type": "page",
+      "title": "chapter6-navigation-autonomy",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "sections/chapter7-robotic-software": {
+      "type": "page",
+      "title": "chapter7-robotic-software",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "sections/sheet-1---fundamentals-of-space-robotics---detailed-explanation": {
+      "type": "page",
+      "title": "sheet-1---fundamentals-of-space-robotics---detailed-explanation",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    },
+    "sources/SRC-2026-06-04-001": {
+      "type": "source",
+      "title": "SRC-2026-06-04-001",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "format": "file",
+      "source_id": "SRC-2026-06-04-001",
+      "raw_path": "raw/sources/SRC-2026-06-04-001/extracted.md",
+      "captured": "2026-06-04",
+      "status": "skeleton"
+    },
+    "sources/SRC-2026-06-04-002": {
+      "type": "source",
+      "title": "SRC-2026-06-04-002",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "format": "file",
+      "source_id": "SRC-2026-06-04-002",
+      "raw_path": "raw/sources/SRC-2026-06-04-002/extracted.md",
+      "captured": "2026-06-04",
+      "status": "skeleton"
+    },
+    "sources/SRC-2026-06-04-003": {
+      "type": "source",
+      "title": "SRC-2026-06-04-003",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "format": "text",
+      "source_id": "SRC-2026-06-04-003",
+      "raw_path": "raw/sources/SRC-2026-06-04-003/extracted.md",
+      "captured": "2026-06-04",
+      "status": "skeleton"
+    },
+    "sources/SRC-2026-06-04-004": {
+      "type": "source",
+      "title": "SRC-2026-06-04-004",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "format": "markdown",
+      "source_id": "SRC-2026-06-04-004",
+      "raw_path": "raw/sources/SRC-2026-06-04-004/extracted.md",
+      "captured": "2026-06-04",
+      "status": "skeleton"
+    },
+    "sources/SRC-2026-06-04-005": {
+      "type": "source",
+      "title": "SRC-2026-06-04-005",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "format": "markdown",
+      "source_id": "SRC-2026-06-04-005",
+      "raw_path": "raw/sources/SRC-2026-06-04-005/extracted.md",
+      "captured": "2026-06-04",
+      "status": "skeleton"
+    },
+    "sources/SRC-2026-06-04-006": {
+      "type": "source",
+      "title": "SRC-2026-06-04-006",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "format": "markdown",
+      "source_id": "SRC-2026-06-04-006",
+      "raw_path": "raw/sources/SRC-2026-06-04-006/extracted.md",
+      "captured": "2026-06-04",
+      "status": "skeleton"
+    },
+    "sources/SRC-2026-06-04-007": {
+      "type": "source",
+      "title": "SRC-2026-06-04-007",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "format": "markdown",
+      "source_id": "SRC-2026-06-04-007",
+      "raw_path": "raw/sources/SRC-2026-06-04-007/extracted.md",
+      "captured": "2026-06-04",
+      "status": "skeleton"
+    },
+    "sources/SRC-2026-06-04-008": {
+      "type": "source",
+      "title": "SRC-2026-06-04-008",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "format": "markdown",
+      "source_id": "SRC-2026-06-04-008",
+      "raw_path": "raw/sources/SRC-2026-06-04-008/extracted.md",
+      "captured": "2026-06-04",
+      "status": "skeleton"
+    },
+    "sources/SRC-2026-06-04-009": {
+      "type": "source",
+      "title": "SRC-2026-06-04-009",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "format": "markdown",
+      "source_id": "SRC-2026-06-04-009",
+      "raw_path": "raw/sources/SRC-2026-06-04-009/extracted.md",
+      "captured": "2026-06-04",
+      "status": "skeleton"
+    },
+    "sources/SRC-2026-06-04-010": {
+      "type": "source",
+      "title": "SRC-2026-06-04-010",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "format": "markdown",
+      "source_id": "SRC-2026-06-04-010",
+      "raw_path": "raw/sources/SRC-2026-06-04-010/extracted.md",
+      "captured": "2026-06-04",
+      "status": "skeleton"
+    },
+    "sources/SRC-2026-06-04-011": {
+      "type": "source",
+      "title": "SRC-2026-06-04-011",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "format": "markdown",
+      "source_id": "SRC-2026-06-04-011",
+      "raw_path": "raw/sources/SRC-2026-06-04-011/extracted.md",
+      "captured": "2026-06-04",
+      "status": "skeleton"
+    },
+    "sources/SRC-2026-06-04-012": {
+      "type": "source",
+      "title": "SRC-2026-06-04-012",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "format": "markdown",
+      "source_id": "SRC-2026-06-04-012",
+      "raw_path": "raw/sources/SRC-2026-06-04-012/extracted.md",
+      "captured": "2026-06-04",
+      "status": "skeleton"
+    },
+    "sources/SRC-2026-06-04-013": {
+      "type": "source",
+      "title": "SRC-2026-06-04-013",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "format": "markdown",
+      "source_id": "SRC-2026-06-04-013",
+      "raw_path": "raw/sources/SRC-2026-06-04-013/extracted.md",
+      "captured": "2026-06-04",
+      "status": "skeleton"
+    },
+    "sources/SRC-2026-06-04-014": {
+      "type": "source",
+      "title": "SRC-2026-06-04-014",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "format": "markdown",
+      "source_id": "SRC-2026-06-04-014",
+      "raw_path": "raw/sources/SRC-2026-06-04-014/extracted.md",
+      "captured": "2026-06-04",
+      "status": "skeleton"
+    },
+    "sources/SRC-2026-06-04-015": {
+      "type": "source",
+      "title": "SRC-2026-06-04-015",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "format": "markdown",
+      "source_id": "SRC-2026-06-04-015",
+      "raw_path": "raw/sources/SRC-2026-06-04-015/extracted.md",
+      "captured": "2026-06-04",
+      "status": "skeleton"
+    },
+    "sources/obs-2026-06-04-chapter-structure-clarified-sheets-1-3-4-and-imgs-belong-to-": {
+      "type": "source",
+      "title": "\"Observation: Chapter structure clarified: sheets 1,3,4 and imgs belong to Chapter 1\"",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "slug": "obs-2026-06-04-chapter-structure-clarified-sheets-1-3-4-and-imgs-belong-to-",
+      "status": "observation",
+      "relevance": "medium",
+      "observed_at": "2026-06-04T19:35:39.564Z",
+      "tags": [
+        "wiki",
+        "structure",
+        "chapters"
+      ],
+      "source_context": "\"Clarifying chapter organization for sections/ directory\""
+    },
+    "sources/obs-2026-06-04-ocr-extracted-all-lictures-pdfs-into-wiki": {
+      "type": "source",
+      "title": "\"Observation: OCR extracted all lictures PDFs into wiki\"",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "slug": "obs-2026-06-04-ocr-extracted-all-lictures-pdfs-into-wiki",
+      "status": "observation",
+      "relevance": "high",
+      "observed_at": "2026-06-04T19:20:38.336Z",
+      "tags": [
+        "wiki",
+        "ocr",
+        "pdf-extraction",
+        "mineru"
+      ],
+      "source_context": "\"OCR extraction of image-based PDFs for space robotics wiki\""
+    },
+    "sources/obs-2026-06-04-sections-wiki-pages-created-for-assessments-and-sheets": {
+      "type": "source",
+      "title": "\"Observation: Sections wiki pages created for assessments and sheets\"",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "slug": "obs-2026-06-04-sections-wiki-pages-created-for-assessments-and-sheets",
+      "status": "observation",
+      "relevance": "high",
+      "observed_at": "2026-06-04T19:32:25.093Z",
+      "tags": [
+        "wiki",
+        "sections",
+        "assessments",
+        "sheets"
+      ],
+      "source_context": "\"Creating wiki pages for sections/ directory content\""
+    },
+    "sources/obs-2026-06-04-sheet-1-detailed-explanation-created-in-wiki": {
+      "type": "source",
+      "title": "\"Observation: Sheet 1 detailed explanation created in wiki\"",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "slug": "obs-2026-06-04-sheet-1-detailed-explanation-created-in-wiki",
+      "status": "observation",
+      "relevance": "high",
+      "observed_at": "2026-06-04T19:54:56.254Z",
+      "tags": [
+        "robotics",
+        "wiki",
+        "space",
+        "fundamentals",
+        "sheet1"
+      ],
+      "source_context": "\"Extracting and explaining Sheet 1 PDF for study\""
+    },
+    "sources/obs-2026-06-04-space-robotics-wiki-initialized-with-extracted-content": {
+      "type": "source",
+      "title": "\"Observation: Space Robotics wiki initialized with extracted content\"",
+      "created": "2026-06-04",
+      "updated": "2026-06-04",
+      "slug": "obs-2026-06-04-space-robotics-wiki-initialized-with-extracted-content",
+      "status": "observation",
+      "relevance": "high",
+      "observed_at": "2026-06-04T19:09:36.476Z",
+      "tags": [
+        "wiki",
+        "robotics",
+        "study",
+        "pdf-extraction"
+      ],
+      "source_context": "\"Initializing LLM Wiki for space robotics study material\""
+    },
+    "syntheses/robotics-study-index": {
+      "type": "page",
+      "title": "robotics-study-index",
+      "created": "2026-06-04",
+      "updated": "2026-06-04"
+    }
+  }
+}

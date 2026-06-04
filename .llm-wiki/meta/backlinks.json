@@ -1,0 +1,417 @@
+{
+  "concepts/A* Path Planning": [],
+  "concepts/Bayesian Inference": [
+    "lectures/robotics3"
+  ],
+  "concepts/Calculus": [],
+  "concepts/Cold Welding": [
+    "lectures/robotics3",
+    "lectures/space-robotics2",
+    "lectures/space-robotics4"
+  ],
+  "concepts/Computer Vision": [],
+  "concepts/DC Motors": [],
+  "concepts/DH Convention": [],
+  "concepts/Kalman Filter": [
+    "lectures/robotics3",
+    "lectures/space-robotics7"
+  ],
+  "concepts/LiDAR": [],
+  "concepts/Linear Algebra": [],
+  "concepts/Navigation": [],
+  "concepts/Outgassing": [],
+  "concepts/Probability and Statistics": [],
+  "concepts/ROS and Flight Software": [],
+  "concepts/Radiation Hardening": [],
+  "concepts/Robotics Study Index": [],
+  "concepts/SRC-2026-06-04-003": [],
+  "concepts/Space Robotics": [],
+  "concepts/Stereo Vision": [],
+  "concepts/Thermal Management": [],
+  "concepts/Trajectory Generation": [],
+  "concepts/a-path-planning-algorithm": [
+    "lectures/space-robotics1",
+    "lectures/space-robotics2",
+    "lectures/space-robotics5",
+    "lectures/space-robotics7",
+    "lectures/space-robotics8"
+  ],
+  "concepts/a-path-planning": [
+    "concepts/computer-vision",
+    "concepts/navigation"
+  ],
+  "concepts/bayesian-inference": [
+    "concepts/kalman-filter"
+  ],
+  "concepts/bldc-motors-for-space-applications": [
+    "concepts/ros-vs-flight-software-frameworks",
+    "lectures/robotics3",
+    "lectures/space-robotics1",
+    "lectures/space-robotics2",
+    "lectures/space-robotics4",
+    "lectures/space-robotics5",
+    "lectures/space-robotics6"
+  ],
+  "concepts/computer-vision": [
+    "concepts/a-path-planning",
+    "concepts/navigation",
+    "concepts/ros-and-flight-software"
+  ],
+  "concepts/concept-name": [],
+  "concepts/dc-motors": [
+    "concepts/space-environment"
+  ],
+  "concepts/dh-convention": [],
+  "concepts/entity-name": [],
+  "concepts/kalman-filter": [
+    "concepts/bayesian-inference",
+    "concepts/linear-algebra"
+  ],
+  "concepts/kinematics-dh-convention": [
+    "concepts/lagrangian-dynamics",
+    "lectures/robotics3",
+    "lectures/space-robotics1",
+    "lectures/space-robotics2",
+    "lectures/space-robotics5",
+    "lectures/space-robotics6",
+    "lectures/space-robotics7",
+    "lectures/space-robotics8"
+  ],
+  "concepts/lagrangian-dynamics": [
+    "concepts/kinematics-dh-convention",
+    "lectures/space-robotics1",
+    "lectures/space-robotics2",
+    "lectures/space-robotics4",
+    "lectures/space-robotics6"
+  ],
+  "concepts/lidar-and-stereo-vision": [
+    "concepts/a-path-planning-algorithm",
+    "concepts/bldc-motors-for-space-applications",
+    "lectures/space-robotics1",
+    "lectures/space-robotics2",
+    "lectures/space-robotics5",
+    "lectures/space-robotics7",
+    "lectures/space-robotics8"
+  ],
+  "concepts/lidar": [
+    "concepts/computer-vision",
+    "concepts/sensors",
+    "concepts/stereo-vision"
+  ],
+  "concepts/linear-algebra": [
+    "concepts/dh-convention",
+    "concepts/kalman-filter",
+    "concepts/trajectory-generation",
+    "lectures/robotics3",
+    "lectures/space-robotics2"
+  ],
+  "concepts/navigation": [
+    "concepts/a-path-planning",
+    "concepts/ros-and-flight-software"
+  ],
+  "concepts/outgassing": [
+    "concepts/space-environment",
+    "concepts/thermal-management",
+    "lectures/robotics3",
+    "lectures/space-robotics2",
+    "lectures/space-robotics4"
+  ],
+  "concepts/radiation-hardening": [
+    "concepts/space-environment",
+    "lectures/robotics3",
+    "lectures/space-robotics2",
+    "lectures/space-robotics4"
+  ],
+  "concepts/ros-and-flight-software": [],
+  "concepts/ros-vs-flight-software-frameworks": [
+    "lectures/space-robotics1",
+    "lectures/space-robotics8"
+  ],
+  "concepts/sensors": [
+    "concepts/lidar",
+    "concepts/stereo-vision"
+  ],
+  "concepts/space-environment": [
+    "concepts/dc-motors",
+    "concepts/outgassing",
+    "concepts/radiation-hardening",
+    "concepts/thermal-management"
+  ],
+  "concepts/stereo-vision": [
+    "concepts/computer-vision",
+    "concepts/lidar",
+    "concepts/sensors"
+  ],
+  "concepts/thermal-management": [
+    "concepts/outgassing",
+    "concepts/radiation-hardening",
+    "concepts/space-environment",
+    "lectures/robotics3",
+    "lectures/space-robotics2",
+    "lectures/space-robotics4"
+  ],
+  "concepts/trajectory-generation": [
+    "concepts/dh-convention",
+    "concepts/linear-algebra"
+  ],
+  "entities/sns-541-robotics-sheets": [
+    "concepts/Bayesian Inference",
+    "concepts/Cold Welding",
+    "concepts/DC Motors",
+    "concepts/Kalman Filter",
+    "concepts/LiDAR",
+    "concepts/Linear Algebra",
+    "concepts/Outgassing",
+    "concepts/Space Robotics",
+    "concepts/Thermal Management",
+    "concepts/Trajectory Generation"
+  ],
+  "entities/space-robotics": [
+    "concepts/Calculus",
+    "concepts/Cold Welding",
+    "concepts/DC Motors",
+    "concepts/Kalman Filter",
+    "concepts/LiDAR",
+    "concepts/Linear Algebra",
+    "concepts/Outgassing",
+    "concepts/Probability and Statistics",
+    "concepts/Radiation Hardening",
+    "concepts/Stereo Vision",
+    "concepts/Thermal Management",
+    "concepts/a-path-planning",
+    "concepts/bayesian-inference",
+    "concepts/dc-motors",
+    "concepts/dh-convention",
+    "concepts/kalman-filter",
+    "concepts/lidar",
+    "concepts/linear-algebra",
+    "concepts/navigation",
+    "concepts/outgassing",
+    "concepts/radiation-hardening",
+    "concepts/ros-and-flight-software",
+    "concepts/stereo-vision",
+    "concepts/thermal-management",
+    "concepts/trajectory-generation"
+  ],
+  "lectures/robotics3": [
+    "lectures/space-robotics4",
+    "lectures/space-robotics5",
+    "lectures/space-robotics6",
+    "lectures/space-robotics7",
+    "lectures/space-robotics8"
+  ],
+  "lectures/space-robotics1": [
+    "lectures/robotics3",
+    "lectures/space-robotics4",
+    "lectures/space-robotics5",
+    "lectures/space-robotics6",
+    "lectures/space-robotics7",
+    "lectures/space-robotics8"
+  ],
+  "lectures/space-robotics2": [
+    "lectures/robotics3",
+    "lectures/space-robotics4",
+    "lectures/space-robotics5",
+    "lectures/space-robotics6",
+    "lectures/space-robotics7",
+    "lectures/space-robotics8"
+  ],
+  "lectures/space-robotics4": [
+    "lectures/robotics3",
+    "lectures/space-robotics5",
+    "lectures/space-robotics6",
+    "lectures/space-robotics7",
+    "lectures/space-robotics8"
+  ],
+  "lectures/space-robotics5": [
+    "lectures/robotics3",
+    "lectures/space-robotics4",
+    "lectures/space-robotics6",
+    "lectures/space-robotics7",
+    "lectures/space-robotics8"
+  ],
+  "lectures/space-robotics6": [
+    "lectures/robotics3",
+    "lectures/space-robotics4",
+    "lectures/space-robotics5",
+    "lectures/space-robotics7",
+    "lectures/space-robotics8"
+  ],
+  "lectures/space-robotics7": [
+    "lectures/space-robotics6",
+    "lectures/space-robotics8"
+  ],
+  "lectures/space-robotics8": [
+    "lectures/space-robotics7"
+  ],
+  "sections/chapter1-foundations-sheets": [
+    "concepts/A* Path Planning",
+    "concepts/Bayesian Inference",
+    "concepts/Cold Welding",
+    "concepts/DC Motors",
+    "concepts/Kalman Filter",
+    "concepts/LiDAR",
+    "concepts/Outgassing",
+    "concepts/Robotics Study Index",
+    "concepts/Space Robotics",
+    "concepts/Stereo Vision",
+    "concepts/Trajectory Generation"
+  ],
+  "sections/chapter2-mathematical-foundations": [
+    "concepts/Bayesian Inference",
+    "concepts/Kalman Filter",
+    "concepts/Linear Algebra",
+    "concepts/Radiation Hardening",
+    "concepts/Robotics Study Index",
+    "concepts/SRC-2026-06-04-003",
+    "concepts/Thermal Management",
+    "concepts/Trajectory Generation"
+  ],
+  "sections/chapter3-physics-mechanics": [
+    "concepts/Cold Welding",
+    "concepts/Outgassing",
+    "concepts/Robotics Study Index",
+    "concepts/SRC-2026-06-04-003",
+    "concepts/Space Robotics",
+    "concepts/Thermal Management"
+  ],
+  "sections/chapter4-robotics-fundamentals": [
+    "concepts/DC Motors",
+    "concepts/DH Convention",
+    "concepts/Robotics Study Index",
+    "concepts/SRC-2026-06-04-003",
+    "concepts/Space Robotics"
+  ],
+  "sections/chapter5-kinematics-dynamics": [
+    "concepts/DH Convention",
+    "concepts/Linear Algebra",
+    "concepts/Robotics Study Index",
+    "concepts/SRC-2026-06-04-003",
+    "concepts/Trajectory Generation"
+  ],
+  "sections/chapter6-navigation-autonomy": [
+    "concepts/A* Path Planning",
+    "concepts/Computer Vision",
+    "concepts/Navigation",
+    "concepts/Robotics Study Index",
+    "concepts/SRC-2026-06-04-003"
+  ],
+  "sections/chapter7-robotic-software": [
+    "concepts/ROS and Flight Software",
+    "concepts/Robotics Study Index",
+    "concepts/SRC-2026-06-04-003",
+    "concepts/Space Robotics"
+  ],
+  "sections/sheet-1---fundamentals-of-space-robotics---detailed-explanation": [],
+  "sources/SRC-2026-06-04-001": [
+    "concepts/concept-name",
+    "concepts/entity-name",
+    "sources/SRC-2026-06-04-001"
+  ],
+  "sources/SRC-2026-06-04-002": [
+    "concepts/concept-name",
+    "concepts/entity-name",
+    "sources/SRC-2026-06-04-002"
+  ],
+  "sources/SRC-2026-06-04-003": [
+    "concepts/concept-name",
+    "concepts/entity-name",
+    "sources/SRC-2026-06-04-003"
+  ],
+  "sources/SRC-2026-06-04-004": [
+    "concepts/A* Path Planning",
+    "concepts/Cold Welding",
+    "concepts/Computer Vision",
+    "concepts/DC Motors",
+    "concepts/DH Convention",
+    "concepts/LiDAR",
+    "concepts/Linear Algebra",
+    "concepts/Outgassing",
+    "concepts/ROS and Flight Software",
+    "concepts/Space Robotics",
+    "concepts/Stereo Vision",
+    "concepts/Thermal Management",
+    "sources/SRC-2026-06-04-004"
+  ],
+  "sources/SRC-2026-06-04-005": [
+    "concepts/concept-name",
+    "concepts/entity-name",
+    "sources/SRC-2026-06-04-005"
+  ],
+  "sources/SRC-2026-06-04-006": [
+    "concepts/concept-name",
+    "concepts/entity-name",
+    "sources/SRC-2026-06-04-006"
+  ],
+  "sources/SRC-2026-06-04-007": [
+    "concepts/concept-name",
+    "concepts/entity-name",
+    "sources/SRC-2026-06-04-007"
+  ],
+  "sources/SRC-2026-06-04-008": [
+    "concepts/concept-name",
+    "concepts/entity-name",
+    "sources/SRC-2026-06-04-008"
+  ],
+  "sources/SRC-2026-06-04-009": [
+    "concepts/concept-name",
+    "concepts/entity-name",
+    "sources/SRC-2026-06-04-009"
+  ],
+  "sources/SRC-2026-06-04-010": [
+    "concepts/concept-name",
+    "concepts/entity-name",
+    "sources/SRC-2026-06-04-010"
+  ],
+  "sources/SRC-2026-06-04-011": [
+    "concepts/concept-name",
+    "concepts/entity-name",
+    "sources/SRC-2026-06-04-011"
+  ],
+  "sources/SRC-2026-06-04-012": [
+    "concepts/concept-name",
+    "concepts/entity-name",
+    "sources/SRC-2026-06-04-012"
+  ],
+  "sources/SRC-2026-06-04-013": [
+    "concepts/concept-name",
+    "concepts/entity-name",
+    "sources/SRC-2026-06-04-013"
+  ],
+  "sources/SRC-2026-06-04-014": [
+    "concepts/concept-name",
+    "concepts/entity-name",
+    "sources/SRC-2026-06-04-014"
+  ],
+  "sources/SRC-2026-06-04-015": [
+    "concepts/concept-name",
+    "concepts/entity-name",
+    "sources/SRC-2026-06-04-015"
+  ],
+  "sources/obs-2026-06-04-chapter-structure-clarified-sheets-1-3-4-and-imgs-belong-to-": [],
+  "sources/obs-2026-06-04-ocr-extracted-all-lictures-pdfs-into-wiki": [],
+  "sources/obs-2026-06-04-sections-wiki-pages-created-for-assessments-and-sheets": [],
+  "sources/obs-2026-06-04-sheet-1-detailed-explanation-created-in-wiki": [],
+  "sources/obs-2026-06-04-space-robotics-wiki-initialized-with-extracted-content": [],
+  "syntheses/robotics-study-index": [
+    "concepts/A* Path Planning",
+    "concepts/Bayesian Inference",
+    "concepts/Calculus",
+    "concepts/Cold Welding",
+    "concepts/Computer Vision",
+    "concepts/DC Motors",
+    "concepts/DH Convention",
+    "concepts/Kalman Filter",
+    "concepts/LiDAR",
+    "concepts/Linear Algebra",
+    "concepts/Navigation",
+    "concepts/Outgassing",
+    "concepts/Probability and Statistics",
+    "concepts/ROS and Flight Software",
+    "concepts/Radiation Hardening",
+    "concepts/Space Robotics",
+    "concepts/Stereo Vision",
+    "concepts/Thermal Management",
+    "concepts/Trajectory Generation"
+  ]
+}

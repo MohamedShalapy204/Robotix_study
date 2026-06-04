@@ -1,0 +1,10 @@
+{
+  "id": "SRC-2026-06-04-002",
+  "captured": "2026-06-04",
+  "packet_version": "1.0",
+  "title": "sections",
+  "file_path": "/home/mohamed/Documents/s8/Robotix/sections",
+  "format": "file",
+  "extractor": "passthrough",
+  "extraction_status": "success"
+}

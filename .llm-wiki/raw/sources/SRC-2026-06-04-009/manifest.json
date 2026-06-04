@@ -1,0 +1,11 @@
+{
+  "id": "SRC-2026-06-04-009",
+  "captured": "2026-06-04",
+  "packet_version": "1.0",
+  "title": "pi-ocr-1780600611426.md",
+  "file_path": "/tmp/pi-ocr-1780600611426.md",
+  "format": "markdown",
+  "extractor": "passthrough",
+  "extraction_status": "success",
+  "content_type": "text/markdown"
+}
